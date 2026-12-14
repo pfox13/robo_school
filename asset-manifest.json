@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/robo_school/static/css/main.20e11c55.css",
+    "main.js": "/robo_school/static/js/main.28796536.js",
+    "static/media/girl.png": "/robo_school/static/media/girl.e4d45d55548e59757045.png",
+    "static/media/maxim.png": "/robo_school/static/media/maxim.339f9e762e787b59cb82.png",
+    "static/media/marina.png": "/robo_school/static/media/marina.dcf9db602695851e83a0.png",
+    "static/media/irina.png": "/robo_school/static/media/irina.b49f20bd457ef19c9355.png",
+    "static/media/logo.svg": "/robo_school/static/media/logo.f5ee980a0a68a55b1c3b90ea1402e6d2.svg",
+    "index.html": "/robo_school/index.html",
+    "main.20e11c55.css.map": "/robo_school/static/css/main.20e11c55.css.map",
+    "main.28796536.js.map": "/robo_school/static/js/main.28796536.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.20e11c55.css",
+    "static/js/main.28796536.js"
+  ]
+}
